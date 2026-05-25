@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem *)",
+      "Bash(Select-Object Mode, FullName)",
+      "Bash(Format-Table -AutoSize)",
+      "PowerShell(Test-Path *)",
+      "Bash(New-Item *)",
+      "Bash(findstr /i \"肋未 03\")",
+      "Bash(Select-String \"户籍\")",
+      "PowerShell(New-Item *)",
+      "Bash(Measure-Object -Line)",
+      "Bash(Select-Object -ExpandProperty Lines)"
+    ]
+  }
+}

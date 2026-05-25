@@ -1,0 +1,7 @@
+{
+  "cssTheme": "Bolt",
+  "theme": "moonstone",
+  "enabledCssSnippets": [
+    "my-theme"
+  ]
+}
